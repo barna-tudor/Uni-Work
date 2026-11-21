@@ -22,7 +22,9 @@
 )
 #let callout(
   tint: auto,
+  breakable: false,
   position: "single", // "single" | "first" | "middle" | "last"
+  no-title: false,
   ..args,
 ) = {
   assert(position in ("single", "first", "middle", "last"))
@@ -30,6 +32,7 @@
     args.named().len() == 0,
     message: "callout: unexpected named arguments",
   )
+
   let pos = args.pos()
   assert(
     pos.len() in (1, 2),
@@ -60,10 +63,10 @@
       top-right: if joined-above { 0pt } else { r },
       bottom-right: if joined-below { 0pt } else { r },
     ),
-    breakable: false,
+    breakable: breakable,
     above: if joined-above { 0pt } else { auto },
     below: if joined-below { 0pt } else { auto },
-    [*#title.* #body],
+    if no-title { body } else [*#title.* #body],
   )
 }
 #let theorem = callout.with("Teoremă")

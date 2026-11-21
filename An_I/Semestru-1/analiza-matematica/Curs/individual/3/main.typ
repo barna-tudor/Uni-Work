@@ -152,3 +152,22 @@ $"df"(x)=12(x-5)$
     f(x)=f(x_0)+(x-x_0)/(1!)f'(x_0) + (x-x_0)^2/(2!)f''(c), c in (x_0,x)
   $
   Dacă $display(f''(x)>=0 => (x-x_0)/(2!)f''(c)>=0 => f(x)>=f(x_0)+(x-x_0)f'(x_0)\, forall x in I)$
+
++ Formula lui Taylor aproximează valorile unei funcții reale.\
+  Ex: Să se aproximeze $sqrt(7)$
+
+  $f(x)=sqrt(x), x>0, x_0=9, f(x_0)=3$,
+
+  $f'(x)=1/(2sqrt(x)), f'(x_0)=1/6$
+
+  $f''(x)=(1/2 x^(-1/2))' = 1/2 dot.op -1/2 dot.op x^(-3/2)$
+
+  $f''(x_0) = -1/4 dot.op 1/sqrt(9^3) = -1/4 dot.op 1/(27)$
+
+  $f'''(x) = 1/2 dot.op (-1/2)(-3/2) dot.op x^(-5/2)$
+
+  $f'''(x_0) = 3/8 dot.op 1/(sqrt(9^5)) = 1/8 dot.op 1/81$
+
+  $("T"3f)(7) = 3 - 1/3 -1/(2 dot.op 27)-1/(6 dot.op 81) = 643/243 approx 2.64609$
+  $(sqrt(7) approx 2.64575)$
+
