@@ -44,6 +44,4 @@ Fie $f:A->RR, A subset.eq RR^n, A eq.not emptyset$
 ]
 
 În anumite condiții avem:
-$
-  f^((3))_(x^2_k x_i)(x)= (f''_(x_k)(x))'_(x_i) = (partial^3 f(x))/()
-$
+$ f^((3))_(x^2_k x_i)(x)= (f''_(x_k)(x))'_(x_i) = (partial^3 f(x))/(partial x_i partial x^2_k) $ derivată mixtă de ordin III, în raport cu $x_k$ de 2 ori și în raport cu $x_i$
