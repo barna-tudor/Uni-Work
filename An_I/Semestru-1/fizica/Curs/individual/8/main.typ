@@ -2,7 +2,7 @@
 #import "/template.typ": *
 #show: conf
 #set math.equation(numbering: "(1)")
-#title[Curs 7: continuarea cursului 6]
+#title[Curs 8: continuarea cursului 6]
 
 = Flux al câmpului electric
 
