@@ -88,18 +88,17 @@
 #grid(columns: (1fr, 2.5fr))[
   #image(bytes(
     ```svg
-        <svg xmlns="http://www.w3.org/2000/svg" width="200pt" height="200pt" font-family="sans-serif"
+    <svg xmlns="http://www.w3.org/2000/svg" width="200pt" height="200pt" font-family="sans-serif"
         font-size="24">
         <g fill="none" stroke="#000" stroke-width="2">
-            <path
-                d="M141.394 25.5h26.74m-24.557 200h22.686M155 25.5v45h-15v30h15v50h-15v30h15v45m0-100h50m-72-56v32m0 48v32m-7.4-96H98v80h35m-35-40H53" />
-            <circle cx="129.1" cy="85.5" r="3.5" />
-            <path stroke-width="2.3" d="M140 144.7V188m0-124.7v43.3" />
-            <g fill="#000">
-                <text xml:space="preserve" x="144.094" y="15.595" font-size="5.333" />
-                <text xml:space="preserve" x="150.643" y="246.082" font-family="Sans" font-size="16"
-                    style="line-height:.6" />
-            </g>
+          <path d="M141.394 25.5h26.74m-24.557 200h22.686M155 25.5v45h-15v30h15v50h-15v30h15v45m0-100h50m-72-56v32m0 48v32m-7.4-96H98v80h35m-35-40H53" />
+          <circle cx="129.1" cy="85.5" r="3.5" />
+          <path stroke-width="2.3" d="M140 144.7V188m0-124.7v43.3" />
+          <g fill="#000">
+            <text xml:space="preserve" x="144.094" y="15.595" font-size="5.333" />
+            <text xml:space="preserve" x="150.643" y="246.082" font-family="Sans" font-size="16"
+            style="line-height:.6" />
+          </g>
         </g>
         <circle cx="155" cy="225.5" r="2.5" />
         <circle cx="155" cy="125.5" r="2.5" />
