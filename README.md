@@ -6,6 +6,7 @@ Most documents are written in [Typst](https://typst.app/); some courses also con
 
 Course Notes also contain things sent on our year's groupchat(s)
 
+
 ## Published PDFs
 
 Compiled PDFs are available at **<https://barna-tudor.github.io/Uni-Work/>**.
@@ -50,7 +51,7 @@ Materie
 - Files `all.typ` include other files (`#include "path/to/file.typ`), and are compiled differently, see `.github/workflows/pdfs.yml`
 - Run `typstyle` with default config before opening a pull request (see below).
     - Alternatively, if using [Tinymist](https://github.com/Myriad-Dreamin/tinymist), change the columns setting from 120 to 80
-
+- This repo uses [Conventional Commits](https://www.conventionalcommits.org), enforced locally via [Pre-Commit](https://pre-commit.com/#install)
 ## Requirements
 For Typst:
 | Tool | Purpose | Install guide |
