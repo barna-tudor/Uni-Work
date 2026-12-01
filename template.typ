@@ -184,4 +184,14 @@
 // children keep using `#show: conf`; it becomes a no-op in all-in-one mode
 #let conf(doc) = if aio { doc } else { base(doc) }
 
+#let blankpage() = context {
+  set page(numbering: none, header: none)
+  pagebreak()
+  align(center + horizon, [
+    #set text(weight: "regular", fill: colors.darkgray, size: sizes.subsection)
+    #emph([This page has been intentionally left blank.])
+  ])
+  counter(page).update(i => i - 1)
+}
+
 #import "@preview/fletcher:0.5.8" as fletcher: diagram, edge, node, shapes
