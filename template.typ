@@ -150,7 +150,7 @@
     .map(((i, g)) => {
       let start = groups.slice(0, i).sum(default: 0)
       _cell(
-        font: "New Computer Modern Mono",
+        font: "New Computer Modern Math",
         bits.slice(start, start + g).join(),
       )
     })
@@ -184,12 +184,12 @@
 // children keep using `#show: conf`; it becomes a no-op in all-in-one mode
 #let conf(doc) = if aio { doc } else { base(doc) }
 
-#let blankpage() = context {
+#let blankpage(weak: false) = context {
   set page(numbering: none, header: none)
-  pagebreak()
+  pagebreak(weak: weak)
   align(center + horizon, [
-    #set text(weight: "regular", fill: colors.darkgray, size: sizes.subsection)
-    #emph([This page has been intentionally left blank.])
+    #set text(weight: "regular", fill: black)
+    == #emph([This page has been intentionally left blank.])
   ])
   counter(page).update(i => i - 1)
 }
